@@ -1,0 +1,17 @@
+# Dataset fuente (demasiado grande para GitHub)
+datos_fuente/Online Retail.xlsx
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# IDEs
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+desktop.ini
